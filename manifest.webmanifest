@@ -43,5 +43,7 @@
     "background_color": "#55AA7F",
     "description": "Official site for the Rodblogan Warfare franchise",
     "display": "standalone",
-    "display_override": ["window-controls-overlay"]
+    "display_override": ["window-controls-overlay"],
+    "orientation": "landscape-primary",
+    "lang": "en-US"
 }
