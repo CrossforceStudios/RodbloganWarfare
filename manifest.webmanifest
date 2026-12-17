@@ -13,7 +13,12 @@
             "src": "assets/img/logo-256.png",
             "type": "image/png",
             "sizes": "256x256"
-        }
+        },
+          {
+                    "src": "assets/img/logo-512.png",
+                    "type": "image/png",
+                    "sizes": "512x512"
+                }
     ],
     "shortcuts": [
         {
