@@ -59,6 +59,9 @@
     "categories": ["games", "entertainment", "news"],
     "dir": "ltr",
     "prefer_related_applications": false,
-    "edge_side_panel": {}
+    "edge_side_panel": {
+        "preferred_width": 250
+    },
+    "start_url": "/RodbloganWarfare"
 
 }
