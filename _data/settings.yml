@@ -16,7 +16,7 @@ menu:
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
 social:
-- {icon: 'github',     link: 'https://github.com/Aerodos12'}
+- {icon: 'github',     link: 'https://github.com/CrossforceStudios'}
 - {icon: 'twitter',    link: 'https://twitter.com/Aerodos12'}
 - {icon: 'rss', link: '/rss-feed.xml', size: 's' }
 # - {icon: 'rss-square', link: '/rss-feed.xml'}
