@@ -57,5 +57,6 @@
     "orientation": "landscape-primary",
     "lang": "en-US",
     "categories": ["games", "entertainment", "news"],
-    "dir": "ltr"
+    "dir": "ltr",
+    "prefer_related_applications": false
 }
