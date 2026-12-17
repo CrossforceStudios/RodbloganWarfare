@@ -58,5 +58,7 @@
     "lang": "en-US",
     "categories": ["games", "entertainment", "news"],
     "dir": "ltr",
-    "prefer_related_applications": false
+    "prefer_related_applications": false,
+    "edge_side_panel": {}
+
 }
