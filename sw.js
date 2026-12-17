@@ -5,6 +5,7 @@ const { registerRoute } = workbox.routing;
 const { NetworkFirst, CacheFirst, StaleWhileRevalidate } = workbox.strategies;
 const { ExpirationPlugin } = workbox.expiration;
 const { CacheableResponsePlugin } = workbox.cacheableResponse;
+const { BackgroundSyncPlugin } = workbox.backgroundSync;
 
 // Cache HTML pages (NetworkFirst ensures fresh content when online)
 registerRoute(
@@ -35,4 +36,18 @@ registerRoute(
       new ExpirationPlugin({ maxEntries: 50, maxAgeSeconds: 30 * 24 * 60 * 60 }),
     ],
   })
+);
+
+// Create a queue that retries failed requests for up to 24 hours
+const bgSyncPlugin = new BackgroundSyncPlugin('api-retry-queue', {
+  maxRetentionTime: 24 * 60, // Specified in minutes (24 hours)
+});
+
+// Intercept POST requests to your API and queue them if offline
+registerRoute(
+  ({ url }) => url.pathname.startsWith('/api/'),
+  new NetworkOnly({
+    plugins: [bgSyncPlugin],
+  }),
+  'POST'
 );
