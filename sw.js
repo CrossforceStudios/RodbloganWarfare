@@ -51,3 +51,23 @@ registerRoute(
   }),
   'POST'
 );
+
+self.addEventListener('periodicsync', (event) => {
+  if (event.tag === 'refresh-game-content') {
+    const urlsToRefresh = [
+      '/',
+      '/posts/'
+    ];
+
+    event.waitUntil(
+      Promise.all(
+        urlsToRefresh.map((url) =>
+          contentStrategy.handle({
+            event,
+            request: new Request(url),
+          })
+        )
+      )
+    );
+  }
+});
